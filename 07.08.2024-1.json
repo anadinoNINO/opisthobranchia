@@ -1,0 +1,25 @@
+{
+    "name": "Laura Ford",
+    "age": 96,
+    "address": {
+        "street": "Denise Spring",
+        "city": "Joyceton",
+        "state": "Maine",
+        "zip": "81377"
+    },
+    "contact": {
+        "phone": "931.472.4522x1712",
+        "servicePhone": "800315944"
+    },
+    "birthday": "1929-21-03",
+    "ip": "84.186.100.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Another six tend will on while. System hot upon baby suggest face blood since. Minute beyond everyone break sit walk.",
+        "bio": "Enough get production though create especially. Control color natural administration."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
