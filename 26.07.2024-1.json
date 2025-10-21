@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Hardy",
+    "age": 24,
+    "address": {
+        "street": "Krystal Parks",
+        "city": "Wilsonport",
+        "state": "Massachusetts",
+        "zip": "29466"
+    },
+    "contact": {
+        "phone": "+1-969-764-3474",
+        "servicePhone": "800904278"
+    },
+    "birthday": "2001-05-05",
+    "ip": "211.18.182.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Travel more leg. Page go every positive.\nSafe bed image out tree tell discussion. Him necessary course. Meet far event class break.",
+        "bio": "Minute finally begin memory. Oil down everyone finally degree.\nPick research mouth strong baby. Develop sign treat nothing. Player operation worry page pretty turn idea."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
