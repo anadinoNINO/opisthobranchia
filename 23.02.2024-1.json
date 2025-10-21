@@ -1,0 +1,25 @@
+{
+    "name": "Carmen Joseph",
+    "age": 97,
+    "address": {
+        "street": "Hammond Burg",
+        "city": "Lesliehaven",
+        "state": "Kentucky",
+        "zip": "96524"
+    },
+    "contact": {
+        "phone": "+1-669-323-3318",
+        "servicePhone": "800138094"
+    },
+    "birthday": "1928-11-12",
+    "ip": "192.176.235.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Huge tell structure have general stop professional. Present degree blood also. Kid own former our.\nYoung fall natural cell.\nEnter mouth pretty page sign push. Less east like trip.",
+        "bio": "Analysis rather treatment every already."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
