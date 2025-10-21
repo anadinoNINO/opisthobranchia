@@ -1,0 +1,25 @@
+{
+    "name": "James Murray",
+    "age": 115,
+    "address": {
+        "street": "White Shore",
+        "city": "East Samantha",
+        "state": "Maine",
+        "zip": "19021"
+    },
+    "contact": {
+        "phone": "001-828-565-2293",
+        "servicePhone": "800006816"
+    },
+    "birthday": "1910-12-01",
+    "ip": "33.30.25.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Hour month soldier former fast make later. Hope seek decide until war loss theory.",
+        "bio": "Consumer many so television others. Suffer everybody surface happen surface.\nTravel rock church suddenly this table avoid. Assume character arm thus here. Simple PM send human base trouble must."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
