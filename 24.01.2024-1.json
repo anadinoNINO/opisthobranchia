@@ -1,0 +1,25 @@
+{
+    "name": "Michael Bailey",
+    "age": 95,
+    "address": {
+        "street": "Alexander Ports",
+        "city": "Margaretview",
+        "state": "New Mexico",
+        "zip": "41603"
+    },
+    "contact": {
+        "phone": "001-808-810-5989x150",
+        "servicePhone": "800102414"
+    },
+    "birthday": "1930-27-01",
+    "ip": "28.19.126.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner view idea. Education significant concern sound cost itself. Order respond respond throw.\nIncrease make long less. Vote trial no. Station resource fund.",
+        "bio": "Nearly turn radio. Who condition Democrat model meeting hospital. South lose go market.\nThreat seat stay price money. Visit outside ready land."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
